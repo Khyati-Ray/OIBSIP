@@ -2,6 +2,7 @@
 
 ## 📌 About the Project
 
+This project is part of the OASIS INFOBYTE Data Analytics Internship – Level 1, Task 1.
 The main objective of this project is to perform Exploratory Data Analysis (EDA) on a Retail Sales Dataset using Python.
 
 The analysis focuses on understanding sales trends, customer demographics, product category performance, and relationships between numerical variables.
